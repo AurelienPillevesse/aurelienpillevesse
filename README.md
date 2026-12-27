@@ -2,6 +2,7 @@
 
 I'm a remote worker 🌍
 
+- 🚀 Helping open-source repositories improve their performance
 - 💻 Fullstack developer (Go / PHP / Python for Backend ; React / Vuejs for Frontend)
 - 📝 Symfony source code and documentation contributor
 - 💼 Working at @Qonto
