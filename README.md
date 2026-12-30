@@ -2,7 +2,10 @@
 
 I'm a remote worker 🌍
 
-- 🚀 Helping open-source repositories improve their performance, like curl ([change](https://github.com/curl/curl/commit/434b1ffbd39fd664344970b5fc3265b7fe942b87))
+- 🚀 Helping open-source repositories improve their performance, like curl:
+  - [mime: faster mime encoding](https://github.com/curl/curl/commit/6b8b274870ca980af657f391e20f2b78981dfb45) (co-authored) — base64 1.62×, quoted-printable text 4.13×, quoted-printable binary 3.94×
+  - [http: reject header name candidates with a colon test before comparing](https://github.com/curl/curl/commit/d1ff7b28e203fce8110c094fcbd82d211194e2c2) — header dispatch −40% to −43%
+  - [hsts: cache the hostname length](https://github.com/curl/curl/commit/434b1ffbd39fd664344970b5fc3265b7fe942b87) — HSTS file loading −35% to −40%
 - 💻 Fullstack developer (Go / PHP / Python for Backend ; React / Vuejs for Frontend)
 - 📝 Symfony source code and documentation contributor
 - 💼 Working at @Qonto
