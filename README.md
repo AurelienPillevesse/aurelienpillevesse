@@ -10,6 +10,8 @@ I'm a remote worker 🌍
   - **actions-runner-controller**, the Kubernetes controller for GitHub Actions self-hosted runners
     - [perf: skip cache deep copy in EphemeralRunnerSet reconcile](https://github.com/actions/actions-runner-controller/pull/4789) — reconcile −85%, memory −83%, allocations −99.8%
     - [Rebuild the cached Actions client when proxy settings change](https://github.com/actions/actions-runner-controller/pull/4793) — proxy changes take effect without restarting the controller
+  - **gin-contrib/sse**, the Server-Sent Events implementation used by the Gin Framework
+    - [perf(encoder): fast-path string and []byte data without allocations](https://github.com/gin-contrib/sse/pull/70) — encoding time up to −95.1%, no more allocations
 - 💻 Fullstack developer (Go / PHP / Python for Backend ; React / Vuejs for Frontend)
 - 📝 Symfony source code and documentation contributor
 - 💼 Working at @Qonto
